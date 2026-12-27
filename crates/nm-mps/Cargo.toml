@@ -1,0 +1,7 @@
+[package]
+name = "nm-mps"
+version.workspace = true
+edition = "2021"
+description = "Pure-Rust zero-dependency gzip/DEFLATE, MPS, and LP parser for native-milp"
+
+[dependencies]

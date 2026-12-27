@@ -1,0 +1,9 @@
+[package]
+name = "nm-cuts-comb"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "Combinatorial cutting planes (lifted knapsack covers, cliques, zero-half) and cut pool manager for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }

@@ -1,0 +1,13 @@
+[package]
+name = "nm-barrier"
+version.workspace = true
+edition = "2024"
+license = "MIT"
+description = "Gen 2 Supernodal AVX-512 Mehrotra interior-point barrier LP solver and basis crossover for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }
+nm-simd = { path = "../nm-simd" }
+
+[dev-dependencies]
+nm-mps = { path = "../nm-mps" }

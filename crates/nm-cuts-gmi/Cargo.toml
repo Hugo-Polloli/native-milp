@@ -1,0 +1,9 @@
+[package]
+name = "nm-cuts-gmi"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "Gomory Mixed-Integer (GMI) and Complemented Mixed-Integer Rounding (c-MIR) cutting-plane generators for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }

@@ -1,0 +1,37 @@
+[package]
+name = "native-milp"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "Unified native-milp 1.0 MILP/LP solver library and CLI"
+
+[lib]
+name = "native_milp"
+path = "src/lib.rs"
+
+[[bin]]
+name = "native-milp"
+path = "src/main.rs"
+
+[dependencies]
+nm-core = { path = "../nm-core" }
+nm-mps = { path = "../nm-mps" }
+nm-presolve = { path = "../nm-presolve" }
+nm-presolve-ext = { path = "../nm-presolve-ext" }
+nm-probing = { path = "../nm-probing" }
+nm-symmetry = { path = "../nm-symmetry" }
+nm-simplex-dual = { path = "../nm-simplex-dual" }
+nm-barrier = { path = "../nm-barrier" }
+nm-cuts-gmi = { path = "../nm-cuts-gmi" }
+nm-cuts-comb = { path = "../nm-cuts-comb" }
+nm-cuts-adv = { path = "../nm-cuts-adv" }
+nm-heur-fast = { path = "../nm-heur-fast" }
+nm-heur-adv = { path = "../nm-heur-adv" }
+nm-heur-lns = { path = "../nm-heur-lns" }
+nm-branching = { path = "../nm-branching" }
+nm-conflict = { path = "../nm-conflict" }
+nm-bb-tree = { path = "../nm-bb-tree" }
+nm-root = { path = "../nm-root" }
+nm-node = { path = "../nm-node" }
+nm-lns-bridge = { path = "../nm-lns-bridge" }
+nm-restart = { path = "../nm-restart" }

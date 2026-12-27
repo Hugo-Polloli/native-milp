@@ -1,0 +1,9 @@
+[package]
+name = "nm-branching"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "Branching strategies, reliability pseudocosts, strong branching, and node selection for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }

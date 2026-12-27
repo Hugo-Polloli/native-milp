@@ -1,0 +1,9 @@
+[package]
+name = "nm-presolve"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "Multi-round algebraic MILP presolver and exact UndoStack postsolve verifier for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }

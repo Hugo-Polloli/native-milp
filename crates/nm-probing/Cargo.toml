@@ -1,0 +1,9 @@
+[package]
+name = "nm-probing"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "Logical probing, clique table, implication graph, and matrix scaling for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }

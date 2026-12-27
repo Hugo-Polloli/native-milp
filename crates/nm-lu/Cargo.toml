@@ -1,0 +1,9 @@
+[package]
+name = "nm-lu"
+version.workspace = true
+edition = "2024"
+license = "MIT"
+description = "Roofline-optimized hyper-sparse simplex basis LU factorization with Gilbert-Peierls solves and Forrest-Tomlin updates"
+
+[dependencies]
+nm-simd = { path = "../nm-simd" }

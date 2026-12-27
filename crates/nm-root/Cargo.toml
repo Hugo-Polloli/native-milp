@@ -1,0 +1,23 @@
+[package]
+name = "nm-root"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "MILP Root Node Master Engine (extended preprocessing, adaptive LP, multi-round classic and advanced cutting planes, reduced-cost fixing, and fast+advanced primal heuristics) for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }
+nm-presolve = { path = "../nm-presolve" }
+nm-presolve-ext = { path = "../nm-presolve-ext" }
+nm-probing = { path = "../nm-probing" }
+nm-symmetry = { path = "../nm-symmetry" }
+nm-simplex-dual = { path = "../nm-simplex-dual" }
+nm-barrier = { path = "../nm-barrier" }
+nm-cuts-gmi = { path = "../nm-cuts-gmi" }
+nm-cuts-comb = { path = "../nm-cuts-comb" }
+nm-cuts-adv = { path = "../nm-cuts-adv" }
+nm-heur-fast = { path = "../nm-heur-fast" }
+nm-heur-adv = { path = "../nm-heur-adv" }
+
+[dev-dependencies]
+nm-mps = { path = "../nm-mps" }

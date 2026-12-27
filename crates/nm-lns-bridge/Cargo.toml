@@ -1,0 +1,19 @@
+[package]
+name = "nm-lns-bridge"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "Live LNS Sub-MIP Improvement Engine bridging nm-heur-lns to presolved nm-node + nm-bb-tree"
+
+[dependencies]
+nm-core = { path = "../nm-core" }
+nm-presolve = { path = "../nm-presolve" }
+nm-heur-lns = { path = "../nm-heur-lns" }
+nm-heur-fast = { path = "../nm-heur-fast" }
+nm-node = { path = "../nm-node" }
+nm-bb-tree = { path = "../nm-bb-tree" }
+nm-branching = { path = "../nm-branching" }
+nm-simplex-dual = { path = "../nm-simplex-dual" }
+
+[dev-dependencies]
+nm-mps = { path = "../nm-mps" }

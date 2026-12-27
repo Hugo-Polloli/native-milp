@@ -1,0 +1,15 @@
+[package]
+name = "nm-presolve-ext"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "Gen 2 multi-stage fused MILP presolve extensions with exact postsolve for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }
+nm-presolve = { path = "../nm-presolve" }
+nm-probing = { path = "../nm-probing" }
+
+[dev-dependencies]
+nm-mps = { path = "../nm-mps" }
+nm-simplex-dual = { path = "../nm-simplex-dual" }

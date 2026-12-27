@@ -1,0 +1,16 @@
+[package]
+name = "nm-cuts-adv"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "Advanced MILP cutting planes (Generalized Flow Cover, Implied Bound / Probing Cuts, Strong Chvatal-Gomory / Strengthened Tableau Aggregation) for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }
+nm-probing = { path = "../nm-probing" }
+nm-cuts-gmi = { path = "../nm-cuts-gmi" }
+nm-cuts-comb = { path = "../nm-cuts-comb" }
+
+[dev-dependencies]
+nm-mps = { path = "../nm-mps" }
+nm-simplex-dual = { path = "../nm-simplex-dual" }

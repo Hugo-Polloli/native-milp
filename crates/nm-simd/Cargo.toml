@@ -1,0 +1,7 @@
+[package]
+name = "nm-simd"
+version.workspace = true
+edition = "2024"
+description = "Zero-dependency AVX-512, AVX2, and scalar SIMD microkernels for native-milp"
+
+[dependencies]

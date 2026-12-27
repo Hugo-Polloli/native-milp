@@ -1,0 +1,113 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: 0
+  RUST_BACKTRACE: 1
+
+jobs:
+  lint-and-checksums:
+    name: Zero-Dep Audit & Checksums
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Verify zero third-party crate dependencies
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, sys
+          meta = json.loads(subprocess.check_output(
+              ["cargo", "metadata", "--format-version", "1", "--offline"], text=True
+          ))
+          external = [p["name"] for p in meta["packages"] if p.get("source") is not None]
+          if external:
+              print(f"ERROR: external crate dependencies found: {external}", file=sys.stderr)
+              sys.exit(1)
+          print(f"OK: {len(meta['packages'])} workspace crates, 0 external dependencies")
+          PY
+
+      - name: Verify SHA256SUMS
+        run: sha256sum -c SHA256SUMS
+
+      - name: Verify tracked synthetic MPS manifest
+        run: python3 bench/fetch_miplib.py --verify-only --synthetic-only
+
+  test-matrix:
+    name: ${{ matrix.label }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: ubuntu-x86-64
+            os: ubuntu-latest
+            rustflags: "-C target-cpu=x86-64 -D warnings"
+            shell: bash
+            require_avx512: false
+          - label: ubuntu-x86-64-v3
+            os: ubuntu-latest
+            rustflags: "-C target-cpu=x86-64-v3 -D warnings"
+            shell: bash
+            require_avx512: false
+          - label: ubuntu-avx512f-fma
+            os: ubuntu-latest
+            rustflags: "-C target-cpu=x86-64 -C target-feature=+avx512f,+fma -D warnings"
+            shell: bash
+            require_avx512: true
+          - label: windows-x86-64
+            os: windows-latest
+            rustflags: "-C target-cpu=x86-64 -D warnings"
+            shell: pwsh
+            require_avx512: false
+          - label: windows-x86-64-v3
+            os: windows-latest
+            rustflags: "-C target-cpu=x86-64-v3 -D warnings"
+            shell: pwsh
+            require_avx512: false
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Build workspace (release)
+        shell: ${{ matrix.shell }}
+        env:
+          RUSTFLAGS: ${{ matrix.rustflags }}
+        run: cargo build --workspace --release --offline
+
+      - name: Run workspace tests (release)
+        shell: ${{ matrix.shell }}
+        env:
+          RUSTFLAGS: ${{ matrix.rustflags }}
+        run: |
+          if [ "${{ matrix.require_avx512 }}" = "true" ] && ! grep -q avx512f /proc/cpuinfo; then
+            echo "Runner lacks avx512f; compile-check only"
+            cargo test --workspace --release --offline --no-run
+          else
+            cargo test --workspace --release --offline
+          fi
+        if: matrix.shell == 'bash'
+
+      - name: Run workspace tests (Windows release)
+        shell: pwsh
+        env:
+          RUSTFLAGS: ${{ matrix.rustflags }}
+        run: cargo test --workspace --release --offline
+        if: matrix.shell == 'pwsh'

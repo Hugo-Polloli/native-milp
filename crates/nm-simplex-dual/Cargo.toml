@@ -1,0 +1,15 @@
+[package]
+name = "nm-simplex-dual"
+version.workspace = true
+edition = "2024"
+license = "MIT"
+description = "Gen 2 roofline-optimized AVX-512 hyper-sparse dual simplex solver for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }
+nm-lu = { path = "../nm-lu" }
+nm-simd = { path = "../nm-simd" }
+
+[dev-dependencies]
+nm-mps = { path = "../nm-mps" }
+nm-presolve = { path = "../nm-presolve" }

@@ -1,0 +1,15 @@
+[package]
+name = "nm-heur-adv"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "Advanced primal heuristics (clique/SOS1 rounding and diving, continuous LP polish, 1-opt/2-opt local search, undercover root fixing) for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }
+nm-probing = { path = "../nm-probing" }
+nm-heur-fast = { path = "../nm-heur-fast" }
+
+[dev-dependencies]
+nm-mps = { path = "../nm-mps" }
+nm-simplex-dual = { path = "../nm-simplex-dual" }

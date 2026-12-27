@@ -1,0 +1,13 @@
+[package]
+name = "nm-simplex-primal"
+version.workspace = true
+edition = "2021"
+description = "AVX-512 hyper-sparse Primal Simplex LP solver for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }
+nm-lu = { path = "../nm-lu" }
+nm-simd = { path = "../nm-simd" }
+
+[dev-dependencies]
+nm-mps = { path = "../nm-mps" }

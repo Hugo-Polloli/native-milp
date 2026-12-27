@@ -1,0 +1,16 @@
+[package]
+name = "nm-restart"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "In-Tree Root Restart and Global Bound Harvesting Controller for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }
+nm-presolve = { path = "../nm-presolve" }
+nm-presolve-ext = { path = "../nm-presolve-ext" }
+nm-probing = { path = "../nm-probing" }
+nm-bb-tree = { path = "../nm-bb-tree" }
+
+[dev-dependencies]
+nm-mps = { path = "../nm-mps" }

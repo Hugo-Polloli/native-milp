@@ -1,0 +1,9 @@
+[package]
+name = "nm-symmetry"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "Pure-Rust MILP symmetry detection (1-WL partition refinement and bounded automorphism search), static lex-leader / orbitope cuts, and dynamic orbital fixing for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }

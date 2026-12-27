@@ -1,0 +1,24 @@
+# Build artifacts
+/target/
+target/
+**/*.rs.bk
+*.pdb
+
+# Downloaded MIPLIB instances (keep bench/miplib/synthetic/ tracked)
+bench/miplib/*.mps
+bench/miplib/*.mps.gz
+bench/miplib/*.solu
+bench/miplib/*.tmp
+
+# Benchmark temporary files
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+

@@ -1,0 +1,11 @@
+instance,tier,threads,time_limit_s,ref_status,ref_obj,highs_status,highs_obj,highs_dual_bound,highs_gap,highs_wall_time_s,highs_lp_iters,highs_mip_nodes,highs_ref_match,highs_verify_pass,native_status,native_obj,native_dual_bound,native_gap,native_wall_time_s,native_solve_time_s,native_lp_iters,native_mip_nodes,native_ref_match,native_verify_pass,native_max_bound_viol,native_max_int_viol,native_max_row_viol,native_obj_diff,speedup_vs_highs,cpu_clean_flag,timestamp
+f2gap40400,tier1,1,5.0,optimal,20772,Optimal,20772,20772,0,0.014776,242,1,PASS,PASS,,,,,,,,,,,,,,,,contended:cargo-rustc(6);cpu=30.5%,2026-12-26T17:12:19Z
+gr4x6,tier1,1,5.0,optimal,202.35,Optimal,202.35,202.35,0,0.024962,50,1,PASS,PASS,,,,,,,,,,,,,,,,contended:cargo-rustc(6);cpu=30.5%,2026-12-26T17:12:19Z
+opt1217,tier1,1,5.0,optimal,-16,Optimal,-16,-16,0,0.032765,500,1,PASS,PASS,,,,,,,,,,,,,,,,contended:cargo-rustc(6);cpu=30.5%,2026-12-26T17:12:20Z
+flugpl,tier1,1,5.0,optimal,1201500,Optimal,1201500,1201500,0,0.058002,240,8,PASS,PASS,,,,,,,,,,,,,,,,contended:cargo-rustc(6);cpu=30.5%,2026-12-26T17:12:20Z
+gt2,tier1,1,5.0,optimal,21166,Optimal,21166,21166,0,0.058249,288,1,PASS,PASS,,,,,,,,,,,,,,,,contended:cargo-rustc(6);cpu=30.5%,2026-12-26T17:12:20Z
+f2gap40400,tier1,8,5.0,optimal,20772,Optimal,20772,20772,0,0.014300,242,1,PASS,PASS,,,,,,,,,,,,,,,,contended:cargo-rustc(6);cpu=30.5%,2026-12-26T17:12:20Z
+gr4x6,tier1,8,5.0,optimal,202.35,Optimal,202.35,202.35,0,0.021770,50,1,PASS,PASS,,,,,,,,,,,,,,,,contended:cargo-rustc(6);cpu=30.5%,2026-12-26T17:12:20Z
+opt1217,tier1,8,5.0,optimal,-16,Optimal,-16,-16,0,0.029173,500,1,PASS,PASS,,,,,,,,,,,,,,,,contended:cargo-rustc(6);cpu=30.5%,2026-12-26T17:12:20Z
+flugpl,tier1,8,5.0,optimal,1201500,Optimal,1201500,1201500,0,0.046015,244,5,PASS,PASS,,,,,,,,,,,,,,,,contended:cargo-rustc(6);cpu=30.5%,2026-12-26T17:12:20Z
+gt2,tier1,8,5.0,optimal,21166,Optimal,21166,21166,0,0.046639,288,1,PASS,PASS,,,,,,,,,,,,,,,,contended:cargo-rustc(6);cpu=30.5%,2026-12-26T17:12:21Z

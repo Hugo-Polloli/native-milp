@@ -1,0 +1,9 @@
+[package]
+name = "nm-heur-fast"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "Fast primal heuristics (lock rounding, ZI-rounding, propagation-guided diving, Feasibility Pump 2.0) for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }

@@ -1,0 +1,45 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/native-milp",
+    "crates/nm-barrier",
+    "crates/nm-bb-tree",
+    "crates/nm-branching",
+    "crates/nm-conflict",
+    "crates/nm-core",
+    "crates/nm-cuts-adv",
+    "crates/nm-cuts-comb",
+    "crates/nm-cuts-gmi",
+    "crates/nm-heur-adv",
+    "crates/nm-heur-fast",
+    "crates/nm-heur-lns",
+    "crates/nm-lns-bridge",
+    "crates/nm-lu",
+    "crates/nm-mps",
+    "crates/nm-node",
+    "crates/nm-presolve",
+    "crates/nm-presolve-ext",
+    "crates/nm-probing",
+    "crates/nm-restart",
+    "crates/nm-root",
+    "crates/nm-simd",
+    "crates/nm-simplex-dual",
+    "crates/nm-simplex-primal",
+    "crates/nm-symmetry",
+]
+default-members = ["crates/native-milp"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+license = "PolyForm-Noncommercial-1.0.0"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+
+[profile.bench]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

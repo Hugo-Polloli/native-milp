@@ -1,0 +1,9 @@
+[package]
+name = "nm-conflict"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "CDCL-style MILP conflict analysis (1-UIP and Farkas dual-ray) and two-watched-literal bound propagator for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }

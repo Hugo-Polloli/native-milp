@@ -1,0 +1,23 @@
+[package]
+name = "nm-node"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "Zero-contention per-worker Branch-and-Cut NodeEvaluator for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }
+nm-probing = { path = "../nm-probing" }
+nm-simplex-dual = { path = "../nm-simplex-dual" }
+nm-cuts-gmi = { path = "../nm-cuts-gmi" }
+nm-cuts-comb = { path = "../nm-cuts-comb" }
+nm-cuts-adv = { path = "../nm-cuts-adv" }
+nm-heur-fast = { path = "../nm-heur-fast" }
+nm-heur-adv = { path = "../nm-heur-adv" }
+nm-branching = { path = "../nm-branching" }
+nm-conflict = { path = "../nm-conflict" }
+nm-symmetry = { path = "../nm-symmetry" }
+nm-bb-tree = { path = "../nm-bb-tree" }
+
+[dev-dependencies]
+nm-mps = { path = "../nm-mps" }

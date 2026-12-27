@@ -1,0 +1,9 @@
+[package]
+name = "nm-bb-tree"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "Cache-aware work-stealing parallel Branch-and-Bound tree engine for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }

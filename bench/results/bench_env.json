@@ -1,0 +1,34 @@
+{
+  "owner": "native-milp",
+  "timestamp": "2026-12-27T08:09:32",
+  "command": [
+    "uv",
+    "run",
+    "--no-project",
+    "--with",
+    "highspy",
+    "--with",
+    "numpy",
+    "python",
+    "bench/run_sealed_v1_0.py"
+  ],
+  "exit_code": 0,
+  "wall_s": 1202.49,
+  "quiet_verified": true,
+  "pinned_physical_8c": true,
+  "high_priority": false,
+  "env_before": {
+    "rustc_count": 0,
+    "ram_free_gb": 36.2,
+    "cpu_pct": 3.2,
+    "ram_total_gb": 63.4,
+    "cargo_count": 0
+  },
+  "env_after": {
+    "cpu_pct": 30.8,
+    "cargo_count": 0,
+    "rustc_count": 0,
+    "ram_free_gb": 36.3,
+    "ram_total_gb": 63.4
+  }
+}

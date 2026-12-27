@@ -1,0 +1,6 @@
+instance,tier,threads,time_limit_s,ref_status,ref_obj,highs_status,highs_obj,highs_dual_bound,highs_gap,highs_wall_time_s,highs_lp_iters,highs_mip_nodes,highs_ref_match,highs_verify_pass,native_status,native_obj,native_dual_bound,native_gap,native_wall_time_s,native_solve_time_s,native_lp_iters,native_mip_nodes,native_ref_match,native_verify_pass,native_max_bound_viol,native_max_int_viol,native_max_row_viol,native_obj_diff,speedup_vs_highs,cpu_clean_flag,timestamp
+gr4x6,tier1,1,10.0,optimal,202.35,,,,,,,,,,Optimal,202.35,202.349999901,4.88123e-10,0.012031,0.003403,170,1,PASS,PASS,0,0,0,0,,contended:lab-native-hsl(3);cpu=18.8%,2026-12-26T18:28:08Z
+opt1217,tier1,1,10.0,optimal,-16,,,,,,,,,,Optimal,-16,-16,0,0.121437,0.111285,2023,2,PASS,PASS,0,0,0,0,,contended:lab-native-hsl(3);cpu=18.8%,2026-12-26T18:28:08Z
+flugpl,tier1,1,10.0,optimal,1201500,,,,,,,,,,Optimal,1201500,1201379.85,0.0001,0.038183,0.029640,989,146,PASS,PASS,0,0,0,0,,contended:lab-native-hsl(3);cpu=18.8%,2026-12-26T18:28:09Z
+gt2,tier1,1,10.0,optimal,21166,,,,,,,,,,Optimal,21166,21165.999938,2.92764e-09,0.019219,0.010231,753,1,PASS,PASS,0,0,0,0,,contended:lab-native-hsl(3);cpu=18.8%,2026-12-26T18:28:09Z
+b-ball,tier1,1,10.0,optimal,-1.5,,,,,,,,,,Optimal,-1.5,-1.5,0,0.028963,0.019343,825,1,PASS,PASS,0,0,4.44089e-16,0,,contended:lab-native-hsl(3);cpu=18.8%,2026-12-26T18:28:09Z

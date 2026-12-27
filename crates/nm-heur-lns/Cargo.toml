@@ -1,0 +1,9 @@
+[package]
+name = "nm-heur-lns"
+version.workspace = true
+edition = "2021"
+license = "MIT"
+description = "Large Neighborhood Search (LNS) primal improvement heuristics (RINS, DINS, Crossover, Local Branching, Mutation LNS) for native-milp"
+
+[dependencies]
+nm-core = { path = "../nm-core" }
